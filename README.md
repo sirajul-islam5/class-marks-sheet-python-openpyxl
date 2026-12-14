@@ -1,6 +1,6 @@
 # Class Marks Sheet — Python & OpenPyXL
 
-A python automation project where I built a formatted Excel marks sheet for a class of five students **entirely from Python code** using the **openpyxl** library. There was no manual work in Excel: the title, headers, data, formulas, merged cells and borders were all written in a Jupyter Notebook.
+A python automation project where I built a formatted Excel marks sheet for a class of five students entirely from Python code using the openpyxl library. There was no manual work in Excel: the title, headers, data, formulas, merged cells and borders were all written in a Jupyter Notebook.
 
 ---
 
